@@ -17,6 +17,7 @@ Esta versión ha sido probada y verificada con éxito en los siguientes modelos:
 * **Roku TV 32" (TCL)**
 * **Roku Express 4K**
 * **Roku 2**
+* **Roku Streaming Stick 4K (3820RW2)** — software 16.0 (en pruebas)
 
 > **¿Lo probaste en otro modelo?** Si instalaste y testeaste este port en un dispositivo Roku diferente y quieres que lo agregue a la lista de compatibilidad, **escríbeme al privado** con el modelo exacto y tu experiencia.
 
