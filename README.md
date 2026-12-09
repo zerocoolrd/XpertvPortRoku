@@ -20,12 +20,23 @@ Esta versión ha sido probada y verificada con éxito en los siguientes modelos:
 
 > **¿Lo probaste en otro modelo?** Si instalaste y testeaste este port en un dispositivo Roku diferente y quieres que lo agregue a la lista de compatibilidad, **escríbeme al privado** con el modelo exacto y tu experiencia.
 
-## ¿Cómo instalar? ##
-*Debes tener modo desarrollador encendido y configurado con su contraseña de resto no funcionará.*
+## ¿Cómo instalar?
 
-> Si lo prefieres puedes ejecutar el .exe en tu ordenador, pc Laptop, para mejor eficiencia y rapidez, el mismo .exe te dará un paso guiado de como realizar la instalación, automáticamente busca tu equipo en la red y se conecta con la contraseña que tu mismo pusiste.
-De no preferir el .exe o hacerlo desde el móvil puedes solo descargarte el .zip conectandote por el navegador en la IP correspondiente y subiendo el archivo.
+Solo necesitas el modo desarrollador y el navegador. No hace falta ningún programa en la PC.
 
+### 1. Activa el modo desarrollador en el Roku
+1. En el control, pulsa: **Home 3 veces, Arriba 2 veces, Derecha, Izquierda, Derecha, Izquierda, Derecha**.
+2. Aparece la pantalla de modo desarrollador: elige **Enable installer** y pon una contraseña (anótala, la vas a necesitar).
+3. El Roku se reinicia en modo desarrollador.
+
+### 2. Anota la IP del Roku
+En el Roku ve a **Ajustes > Red > Acerca de** y anota la dirección IP (por ejemplo `192.168.1.10`). El teléfono o la PC tienen que estar en la misma Wi-Fi que el Roku.
+
+### 3. Sube el ZIP desde el navegador
+1. En el navegador del teléfono o la PC, entra a `http://<IP-del-Roku>/` (por ejemplo `http://192.168.1.10/`).
+2. Inicia sesión con usuario `rokudev` y la contraseña que pusiste en el modo desarrollador.
+3. En **Developer Application Installer**, pulsa **Browse** o **Examinar**, elige el archivo `.zip` del canal y pulsa **Install**.
+4. Cuando termine, el canal aparece en la pantalla principal del Roku.
 
 ## Nuevas versiones se publicaran acá mientras se solventa lo de actualización vía OTA ##
 
